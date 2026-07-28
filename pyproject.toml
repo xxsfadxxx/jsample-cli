@@ -1,0 +1,12 @@
+[project]
+name = "jsample-cli"
+version = "0.1.0"
+description = "Seeded JSONL sampler with label balance reporting"
+authors = [{ name = "xxsfadxxx" }]
+requires-python = ">=3.11"
+
+[project.scripts]
+jsample = "jsample.cli:main"
+
+[tool.setuptools]
+packages = ["jsample"]
