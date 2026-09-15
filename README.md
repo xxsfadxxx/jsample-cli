@@ -44,6 +44,8 @@ jsample data.jsonl --n 800 --seed 7 --split 0.2 --out-dir ./sample
 - A split of `0.0` writes one `sample.jsonl`; anything above `0.0` writes
   `train.jsonl` and `val.jsonl`.
 - Duplicate rows are kept as-is; dedupe upstream if that matters.
+- Reservoir outcomes depend on input order, so sort the file first if you need
+  a sample that stays stable across reshuffles.
 
 ## Tests
 
